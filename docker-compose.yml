@@ -1,0 +1,15 @@
+services:
+  dashboard:
+    build: .
+    ports:
+      - "127.0.0.1:${SENTINELML_PORT:-8501}:8501"
+    volumes:
+      - demo-state:/state
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health',timeout=3).read()"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+volumes:
+  demo-state:
+
