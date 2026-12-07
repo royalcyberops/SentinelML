@@ -7,3 +7,4 @@ business_start: 6
 business_end: 22
 sensitive_paths: ["/.env", "/.git/config"]
 
+contamination: 0.01
