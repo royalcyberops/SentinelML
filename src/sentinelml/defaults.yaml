@@ -1,0 +1,9 @@
+window_minutes: 5
+failures: 12
+users: 8
+requests_per_second: 2
+missing_paths: 10
+business_start: 6
+business_end: 22
+sensitive_paths: ["/.env", "/.git/config"]
+
